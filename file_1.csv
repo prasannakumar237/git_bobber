@@ -1,0 +1,401 @@
+Student_ID,Age,Gender,High_School_GPA,SAT_Score,University_GPA,Field_of_Study,Internships_Completed,Projects_Completed,Certifications
+S001,22,Male,3.8,1450,3.6,Computer Science,3,7,2
+S002,24,Female,3.6,1380,3.4,Business,2,5,3
+S003,21,Male,3.9,1520,3.8,Engineering,4,9,4
+S004,23,Female,3.5,1300,3.2,Psychology,1,3,1
+S005,25,Male,3.7,1420,3.5,Medicine,2,6,2
+S006,22,Female,3.4,1250,3.1,Education,1,4,1
+S007,24,Male,3.2,1180,2.9,Arts,0,2,0
+S008,23,Female,3.8,1480,3.7,Law,3,8,3
+S009,21,Male,3.6,1350,3.3,Finance,2,5,2
+S010,25,Female,3.9,1550,3.9,Computer Science,4,9,5
+S011,22,Male,3.3,1220,3,Marketing,1,3,1
+S012,24,Female,3.7,1400,3.5,Nursing,2,6,2
+S013,23,Male,3.5,1320,3.2,Engineering,2,5,2
+S014,21,Female,3.8,1460,3.6,Business,3,7,3
+S015,25,Male,3.6,1380,3.4,Computer Science,3,6,3
+S016,22,Female,3.4,1240,3.1,Psychology,1,4,1
+S017,24,Male,3.2,1160,2.8,Arts,0,2,0
+S018,23,Female,3.9,1580,4,Medicine,4,9,5
+S019,21,Male,3.7,1420,3.5,Engineering,3,7,3
+S020,25,Female,3.5,1300,3.2,Education,2,5,2
+S021,22,Male,3.8,1470,3.7,Finance,3,8,3
+S022,24,Female,3.6,1360,3.4,Marketing,2,6,2
+S023,23,Male,3.4,1280,3.1,Business,1,4,1
+S024,21,Female,3.9,1540,3.9,Computer Science,4,9,4
+S025,25,Male,3.7,1400,3.5,Law,3,7,3
+S026,22,Female,3.5,1320,3.3,Nursing,2,5,2
+S027,24,Male,3.3,1200,3,Psychology,1,3,1
+S028,23,Female,3.8,1490,3.7,Engineering,3,8,3
+S029,21,Male,3.6,1340,3.4,Business,2,6,2
+S030,25,Female,3.9,1560,4,Medicine,4,9,5
+S031,22,Male,3.4,1260,3.1,Marketing,1,4,1
+S032,24,Female,3.7,1420,3.5,Finance,3,7,3
+S033,23,Male,3.5,1300,3.2,Computer Science,2,5,2
+S034,21,Female,3.8,1480,3.6,Business,3,8,3
+S035,25,Male,3.6,1380,3.4,Engineering,3,6,3
+S036,22,Female,3.2,1180,2.9,Arts,0,2,0
+S037,24,Male,3.9,1530,3.8,Law,4,9,4
+S038,23,Female,3.7,1400,3.5,Psychology,2,6,2
+S039,21,Male,3.5,1320,3.3,Medicine,2,5,2
+S040,25,Female,3.8,1500,3.7,Computer Science,3,7,3
+S041,22,Male,3.6,1360,3.4,Business,2,5,2
+S042,24,Female,3.4,1240,3.1,Education,1,4,1
+S043,23,Male,3.2,1190,2.8,Arts,0,2,0
+S044,21,Female,3.9,1570,3.9,Engineering,4,9,5
+S045,25,Male,3.7,1410,3.5,Finance,3,7,3
+S046,22,Female,3.5,1290,3.2,Marketing,2,5,2
+S047,24,Male,3.3,1210,3,Psychology,1,3,1
+S048,23,Female,3.8,1450,3.6,Business,3,8,3
+S049,21,Male,3.6,1330,3.4,Computer Science,2,6,2
+S050,25,Female,3.9,1540,3.9,Medicine,4,9,5
+S051,22,Male,3.5,1280,3.2,Engineering,2,5,2
+S052,24,Female,3.7,1420,3.5,Business,3,7,3
+S053,23,Male,3.4,1260,3.1,Marketing,1,4,1
+S054,21,Female,3.9,1540,3.9,Computer Science,4,9,5
+S055,25,Male,3.6,1380,3.4,Law,3,6,3
+S056,22,Female,3.2,1180,2.9,Arts,0,2,0
+S057,24,Male,3.8,1490,3.7,Medicine,4,9,4
+S058,23,Female,3.6,1340,3.4,Finance,2,5,2
+S059,21,Male,3.7,1460,3.6,Engineering,3,7,3
+S060,25,Female,3.5,1320,3.3,Psychology,2,5,2
+S061,22,Male,3.3,1220,3,Business,1,4,1
+S062,24,Female,3.9,1570,3.9,Computer Science,4,9,5
+S063,23,Male,3.6,1380,3.5,Law,3,7,3
+S064,21,Female,3.4,1240,3.2,Nursing,2,6,2
+S065,25,Male,3.2,1160,2.8,Arts,0,2,0
+S066,22,Female,3.8,1480,3.7,Business,3,8,3
+S067,24,Male,3.5,1300,3.3,Engineering,2,6,2
+S068,23,Female,3.7,1440,3.5,Psychology,3,7,3
+S069,21,Male,3.9,1550,3.8,Medicine,4,9,5
+S070,25,Female,3.6,1360,3.4,Marketing,3,6,3
+S071,22,Male,3.4,1280,3.1,Business,1,5,1
+S072,24,Female,3.8,1500,3.7,Computer Science,4,8,4
+S073,23,Male,3.5,1320,3.3,Law,2,5,2
+S074,21,Female,3.7,1460,3.6,Engineering,3,7,3
+S075,25,Male,3.9,1580,4,Medicine,4,9,5
+S076,22,Female,3.6,1400,3.5,Psychology,2,6,2
+S077,24,Male,3.3,1200,3,Arts,1,3,1
+S078,23,Female,3.8,1520,3.8,Business,3,8,3
+S079,21,Male,3.5,1340,3.4,Engineering,2,5,2
+S080,25,Female,3.7,1420,3.5,Marketing,3,7,3
+S081,22,Male,3.4,1260,3.2,Business,1,4,1
+S082,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S083,23,Male,3.6,1380,3.4,Law,3,6,3
+S084,21,Female,3.5,1300,3.3,Psychology,2,5,2
+S085,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S086,22,Female,3.6,1360,3.5,Business,3,7,3
+S087,24,Male,3.4,1240,3.1,Arts,1,3,1
+S088,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S089,21,Male,3.9,1560,3.9,Computer Science,4,9,5
+S090,25,Female,3.5,1320,3.3,Marketing,2,6,2
+S091,22,Male,3.3,1180,2.9,Psychology,1,3,1
+S092,24,Female,3.8,1500,3.7,Business,3,8,3
+S093,23,Male,3.6,1340,3.4,Engineering,2,5,2
+S094,21,Female,3.7,1440,3.5,Medicine,3,7,3
+S095,25,Male,3.9,1570,3.8,Computer Science,4,9,5
+S096,22,Female,3.5,1280,3.2,Law,2,6,2
+S097,24,Male,3.4,1220,3,Business,1,4,1
+S098,23,Female,3.8,1520,3.7,Psychology,3,8,3
+S099,21,Male,3.6,1360,3.4,Engineering,2,5,2
+S100,25,Female,3.7,1400,3.5,Medicine,3,7,3
+S101,22,Male,3.5,1300,3.3,Business,2,6,2
+S102,24,Female,3.7,1440,3.5,Engineering,3,7,3
+S103,23,Male,3.4,1260,3.1,Psychology,1,4,1
+S104,21,Female,3.9,1560,3.8,Computer Science,4,9,5
+S105,25,Male,3.6,1380,3.4,Law,3,6,3
+S106,22,Female,3.2,1180,2.9,Arts,0,2,0
+S107,24,Male,3.8,1500,3.7,Medicine,4,8,4
+S108,23,Female,3.6,1340,3.4,Marketing,2,5,2
+S109,21,Male,3.7,1480,3.6,Engineering,3,7,3
+S110,25,Female,3.5,1320,3.3,Business,2,6,2
+S111,22,Male,3.3,1240,3,Psychology,1,3,1
+S112,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S113,23,Male,3.6,1360,3.4,Law,3,6,3
+S114,21,Female,3.5,1300,3.2,Marketing,2,5,2
+S115,25,Male,3.8,1520,3.7,Engineering,4,8,4
+S116,22,Female,3.6,1380,3.5,Business,3,7,3
+S117,24,Male,3.4,1280,3.1,Arts,1,4,1
+S118,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S119,21,Male,3.9,1580,3.9,Computer Science,4,9,5
+S120,25,Female,3.6,1400,3.4,Law,3,6,3
+S121,22,Male,3.4,1220,3,Psychology,1,3,1
+S122,24,Female,3.8,1480,3.7,Business,3,8,3
+S123,23,Male,3.5,1340,3.3,Engineering,2,6,2
+S124,21,Female,3.7,1440,3.5,Marketing,3,7,3
+S125,25,Male,3.9,1560,3.8,Medicine,4,9,5
+S126,22,Female,3.5,1300,3.2,Business,2,5,2
+S127,24,Male,3.3,1200,3,Arts,1,3,1
+S128,23,Female,3.8,1520,3.7,Engineering,3,8,3
+S129,21,Male,3.6,1360,3.4,Law,2,5,2
+S130,25,Female,3.7,1420,3.5,Psychology,3,7,3
+S131,22,Male,3.4,1260,3.1,Business,1,4,1
+S132,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S133,23,Male,3.6,1380,3.4,Marketing,3,6,3
+S134,21,Female,3.5,1320,3.3,Engineering,2,5,2
+S135,25,Male,3.8,1500,3.7,Business,3,7,3
+S136,22,Female,3.6,1340,3.5,Psychology,2,6,2
+S137,24,Male,3.4,1240,3,Arts,1,3,1
+S138,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S139,21,Male,3.9,1560,3.9,Computer Science,4,9,5
+S140,25,Female,3.5,1280,3.2,Law,2,6,2
+S141,22,Male,3.3,1180,2.9,Business,1,4,1
+S142,24,Female,3.8,1520,3.7,Marketing,3,8,3
+S143,23,Male,3.6,1360,3.4,Engineering,2,5,2
+S144,21,Female,3.7,1480,3.5,Psychology,3,7,3
+S145,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S146,22,Female,3.5,1320,3.3,Business,2,6,2
+S147,24,Male,3.4,1220,3,Arts,1,3,1
+S148,23,Female,3.8,1500,3.7,Computer Science,3,8,3
+S149,21,Male,3.6,1340,3.4,Law,2,5,2
+S150,25,Female,3.7,1400,3.5,Psychology,3,7,3
+S151,22,Male,3.5,1300,3.2,Engineering,2,6,2
+S152,24,Female,3.9,1540,3.9,Business,4,9,4
+S153,23,Male,3.6,1380,3.5,Marketing,3,7,3
+S154,21,Female,3.4,1260,3.1,Psychology,1,4,1
+S155,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S156,22,Female,3.7,1420,3.5,Business,3,7,3
+S157,24,Male,3.5,1300,3.3,Law,2,6,2
+S158,23,Female,3.9,1560,3.9,Computer Science,4,9,5
+S159,21,Male,3.6,1360,3.4,Psychology,2,5,2
+S160,25,Female,3.7,1440,3.6,Marketing,3,7,3
+S161,22,Male,3.4,1240,3,Business,1,4,1
+S162,24,Female,3.8,1500,3.7,Engineering,3,8,3
+S163,23,Male,3.5,1320,3.3,Law,2,5,2
+S164,21,Female,3.7,1460,3.5,Psychology,3,7,3
+S165,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S166,22,Female,3.6,1380,3.4,Business,2,6,2
+S167,24,Male,3.3,1200,3,Arts,1,3,1
+S168,23,Female,3.8,1520,3.7,Computer Science,3,8,3
+S169,21,Male,3.6,1340,3.4,Marketing,2,5,2
+S170,25,Female,3.7,1400,3.5,Engineering,3,7,3
+S171,22,Male,3.5,1280,3.2,Business,2,6,2
+S172,24,Female,3.7,1440,3.5,Engineering,3,7,3
+S173,23,Male,3.4,1260,3.1,Psychology,1,4,1
+S174,21,Female,3.9,1560,3.8,Computer Science,4,9,5
+S175,25,Male,3.6,1380,3.4,Law,3,6,3
+S176,22,Female,3.2,1180,2.9,Arts,0,2,0
+S177,24,Male,3.8,1500,3.7,Medicine,4,8,4
+S178,23,Female,3.6,1340,3.4,Marketing,2,5,2
+S179,21,Male,3.7,1480,3.6,Engineering,3,7,3
+S180,25,Female,3.5,1320,3.3,Business,2,6,2
+S181,22,Male,3.3,1240,3,Psychology,1,3,1
+S182,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S183,23,Male,3.6,1360,3.4,Law,3,6,3
+S184,21,Female,3.5,1300,3.2,Marketing,2,5,2
+S185,25,Male,3.8,1520,3.7,Engineering,4,8,4
+S186,22,Female,3.6,1380,3.5,Business,3,7,3
+S187,24,Male,3.4,1280,3.1,Arts,1,4,1
+S188,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S189,21,Male,3.9,1580,3.9,Computer Science,4,9,5
+S190,25,Female,3.6,1400,3.4,Law,3,6,3
+S191,22,Male,3.4,1220,3,Psychology,1,3,1
+S192,24,Female,3.8,1480,3.7,Business,3,8,3
+S193,23,Male,3.5,1340,3.3,Engineering,2,6,2
+S194,21,Female,3.7,1440,3.5,Marketing,3,7,3
+S195,25,Male,3.9,1560,3.8,Medicine,4,9,5
+S196,22,Female,3.5,1300,3.2,Business,2,5,2
+S197,24,Male,3.3,1200,3,Arts,1,3,1
+S198,23,Female,3.8,1520,3.7,Engineering,3,8,3
+S199,21,Male,3.6,1360,3.4,Law,2,5,2
+S200,25,Female,3.7,1420,3.5,Psychology,3,7,3
+S201,22,Male,3.4,1260,3.1,Business,1,4,1
+S202,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S203,23,Male,3.6,1380,3.4,Marketing,3,6,3
+S204,21,Female,3.5,1320,3.3,Engineering,2,5,2
+S205,25,Male,3.8,1500,3.7,Business,3,7,3
+S206,22,Female,3.6,1340,3.5,Psychology,2,6,2
+S207,24,Male,3.4,1240,3,Arts,1,3,1
+S208,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S209,21,Male,3.9,1560,3.9,Computer Science,4,9,5
+S210,25,Female,3.5,1280,3.2,Law,2,6,2
+S211,22,Male,3.3,1180,2.9,Business,1,4,1
+S212,24,Female,3.8,1520,3.7,Marketing,3,8,3
+S213,23,Male,3.6,1360,3.4,Engineering,2,5,2
+S214,21,Female,3.7,1480,3.5,Psychology,3,7,3
+S215,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S216,22,Female,3.5,1320,3.3,Business,2,6,2
+S217,24,Male,3.4,1220,3,Arts,1,3,1
+S218,23,Female,3.8,1500,3.7,Computer Science,3,8,3
+S219,21,Male,3.6,1340,3.4,Law,2,5,2
+S220,25,Female,3.7,1400,3.5,Psychology,3,7,3
+S221,22,Male,3.5,1300,3.2,Engineering,2,6,2
+S222,24,Female,3.9,1540,3.9,Business,4,9,4
+S223,23,Male,3.6,1380,3.5,Marketing,3,7,3
+S224,21,Female,3.4,1260,3.1,Psychology,1,4,1
+S225,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S226,22,Female,3.7,1420,3.5,Business,3,7,3
+S227,24,Male,3.5,1300,3.3,Law,2,6,2
+S228,23,Female,3.9,1560,3.9,Computer Science,4,9,5
+S229,21,Male,3.6,1360,3.4,Psychology,2,5,2
+S230,25,Female,3.7,1440,3.6,Marketing,3,7,3
+S231,22,Male,3.5,1300,3.3,Business,2,6,2
+S232,24,Female,3.7,1440,3.5,Engineering,3,7,3
+S233,23,Male,3.4,1260,3.1,Psychology,1,4,1
+S234,21,Female,3.9,1560,3.8,Computer Science,4,9,5
+S235,25,Male,3.6,1380,3.4,Law,3,6,3
+S236,22,Female,3.2,1180,2.9,Arts,0,2,0
+S237,24,Male,3.8,1500,3.7,Medicine,4,8,4
+S238,23,Female,3.6,1340,3.4,Marketing,2,5,2
+S239,21,Male,3.7,1480,3.6,Engineering,3,7,3
+S240,25,Female,3.5,1320,3.3,Business,2,6,2
+S241,22,Male,3.3,1240,3,Psychology,1,3,1
+S242,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S243,23,Male,3.6,1360,3.4,Law,3,6,3
+S244,21,Female,3.5,1300,3.2,Marketing,2,5,2
+S245,25,Male,3.8,1520,3.7,Engineering,4,8,4
+S246,22,Female,3.6,1380,3.5,Business,3,7,3
+S247,24,Male,3.4,1280,3.1,Arts,1,4,1
+S248,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S249,21,Male,3.9,1580,3.9,Computer Science,4,9,5
+S250,25,Female,3.6,1400,3.4,Law,3,6,3
+S251,22,Male,3.4,1220,3,Psychology,1,3,1
+S252,24,Female,3.8,1480,3.7,Business,3,8,3
+S253,23,Male,3.5,1340,3.3,Engineering,2,6,2
+S254,21,Female,3.7,1440,3.5,Marketing,3,7,3
+S255,25,Male,3.9,1560,3.8,Medicine,4,9,5
+S256,22,Female,3.5,1300,3.2,Business,2,5,2
+S257,24,Male,3.3,1200,3,Arts,1,3,1
+S258,23,Female,3.8,1520,3.7,Computer Science,3,8,3
+S259,21,Male,3.6,1360,3.4,Law,2,5,2
+S260,25,Female,3.7,1420,3.5,Psychology,3,7,3
+S261,22,Male,3.4,1260,3.1,Business,1,4,1
+S262,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S263,23,Male,3.6,1380,3.4,Marketing,3,6,3
+S264,21,Female,3.5,1320,3.3,Engineering,2,5,2
+S265,25,Male,3.8,1500,3.7,Business,3,7,3
+S266,22,Female,3.6,1340,3.5,Psychology,2,6,2
+S267,24,Male,3.4,1240,3,Arts,1,3,1
+S268,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S269,21,Male,3.9,1560,3.9,Computer Science,4,9,5
+S270,25,Female,3.5,1280,3.2,Law,2,6,2
+S271,22,Male,3.3,1180,2.9,Business,1,4,1
+S272,24,Female,3.8,1520,3.7,Marketing,3,8,3
+S273,23,Male,3.6,1360,3.4,Engineering,2,5,2
+S274,21,Female,3.7,1480,3.5,Psychology,3,7,3
+S275,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S276,22,Female,3.5,1320,3.3,Business,2,6,2
+S277,24,Male,3.4,1220,3,Arts,1,3,1
+S278,23,Female,3.8,1500,3.7,Computer Science,3,8,3
+S279,21,Male,3.6,1340,3.4,Law,2,5,2
+S280,25,Female,3.7,1400,3.5,Psychology,3,7,3
+S281,22,Male,3.5,1300,3.2,Engineering,2,6,2
+S282,24,Female,3.9,1540,3.9,Business,4,9,4
+S283,23,Male,3.6,1380,3.5,Marketing,3,7,3
+S284,21,Female,3.4,1260,3.1,Psychology,1,4,1
+S285,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S286,22,Female,3.7,1420,3.5,Business,3,7,3
+S287,24,Male,3.5,1300,3.3,Law,2,6,2
+S288,23,Female,3.9,1560,3.9,Computer Science,4,9,5
+S289,21,Male,3.6,1360,3.4,Psychology,2,5,2
+S290,25,Female,3.7,1440,3.6,Marketing,3,7,3
+S291,22,Male,3.4,1240,3,Business,1,4,1
+S292,24,Female,3.8,1500,3.7,Engineering,3,8,3
+S293,23,Male,3.5,1320,3.3,Law,2,5,2
+S294,21,Female,3.7,1460,3.5,Psychology,3,7,3
+S295,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S296,22,Female,3.6,1380,3.4,Business,2,6,2
+S297,24,Male,3.3,1200,3,Arts,1,3,1
+S298,23,Female,3.8,1520,3.7,Computer Science,3,8,3
+S299,21,Male,3.6,1340,3.4,Marketing,2,5,2
+S300,25,Female,3.7,1400,3.5,Engineering,3,7,3
+S301,22,Male,3.5,1300,3.3,Business,2,6,2
+S302,24,Female,3.7,1440,3.5,Engineering,3,7,3
+S303,23,Male,3.4,1260,3.1,Psychology,1,4,1
+S304,21,Female,3.9,1560,3.8,Computer Science,4,9,5
+S305,25,Male,3.6,1380,3.4,Law,3,6,3
+S306,22,Female,3.2,1180,2.9,Arts,0,2,0
+S307,24,Male,3.8,1500,3.7,Medicine,4,8,4
+S308,23,Female,3.6,1340,3.4,Marketing,2,5,2
+S309,21,Male,3.7,1480,3.6,Engineering,3,7,3
+S310,25,Female,3.5,1320,3.3,Business,2,6,2
+S311,22,Male,3.3,1240,3,Psychology,1,3,1
+S312,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S313,23,Male,3.6,1360,3.4,Law,3,6,3
+S314,21,Female,3.5,1300,3.2,Marketing,2,5,2
+S315,25,Male,3.8,1520,3.7,Engineering,4,8,4
+S316,22,Female,3.6,1380,3.5,Business,3,7,3
+S317,24,Male,3.4,1280,3.1,Arts,1,4,1
+S318,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S319,21,Male,3.9,1580,3.9,Computer Science,4,9,5
+S320,25,Female,3.6,1400,3.4,Law,3,6,3
+S321,22,Male,3.4,1220,3,Psychology,1,3,1
+S322,24,Female,3.8,1480,3.7,Business,3,8,3
+S323,23,Male,3.5,1340,3.3,Engineering,2,6,2
+S324,21,Female,3.7,1440,3.5,Marketing,3,7,3
+S325,25,Male,3.9,1560,3.8,Medicine,4,9,5
+S326,22,Female,3.5,1300,3.2,Business,2,5,2
+S327,24,Male,3.3,1200,3,Arts,1,3,1
+S328,23,Female,3.8,1520,3.7,Computer Science,3,8,3
+S329,21,Male,3.6,1360,3.4,Law,2,5,2
+S330,25,Female,3.7,1420,3.5,Psychology,3,7,3
+S331,22,Male,3.4,1260,3.1,Business,1,4,1
+S332,24,Female,3.9,1540,3.9,Computer Science,4,9,5
+S333,23,Male,3.6,1380,3.4,Marketing,3,6,3
+S334,21,Female,3.5,1320,3.3,Engineering,2,5,2
+S335,25,Male,3.8,1500,3.7,Business,3,7,3
+S336,22,Female,3.6,1340,3.5,Psychology,2,6,2
+S337,24,Male,3.4,1240,3,Arts,1,3,1
+S338,23,Female,3.7,1460,3.6,Medicine,3,7,3
+S339,21,Male,3.9,1560,3.9,Computer Science,4,9,5
+S340,25,Female,3.5,1280,3.2,Law,2,6,2
+S341,22,Male,3.3,1180,2.9,Business,1,4,1
+S342,24,Female,3.8,1520,3.7,Marketing,3,8,3
+S343,23,Male,3.6,1360,3.4,Engineering,2,5,2
+S344,21,Female,3.7,1480,3.5,Psychology,3,7,3
+S345,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S346,22,Female,3.5,1320,3.3,Business,2,6,2
+S347,24,Male,3.4,1220,3,Arts,1,3,1
+S348,23,Female,3.8,1500,3.7,Computer Science,3,8,3
+S349,21,Male,3.6,1340,3.4,Law,2,5,2
+S350,25,Female,3.7,1400,3.5,Psychology,3,7,3
+S351,22,Male,3.5,1300,3.2,Engineering,2,6,2
+S352,24,Female,3.9,1540,3.9,Business,4,9,4
+S353,23,Male,3.6,1380,3.5,Marketing,3,7,3
+S354,21,Female,3.4,1260,3.1,Psychology,1,4,1
+S355,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S356,22,Female,3.7,1420,3.5,Business,3,7,3
+S357,24,Male,3.5,1300,3.3,Law,2,6,2
+S358,23,Female,3.9,1560,3.9,Computer Science,4,9,5
+S359,21,Male,3.6,1360,3.4,Psychology,2,5,2
+S360,25,Female,3.7,1440,3.6,Marketing,3,7,3
+S361,22,Male,3.4,1240,3,Business,1,4,1
+S362,24,Female,3.8,1500,3.7,Engineering,3,8,3
+S363,23,Male,3.5,1320,3.3,Law,2,5,2
+S364,21,Female,3.7,1460,3.5,Psychology,3,7,3
+S365,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S366,22,Female,3.6,1380,3.4,Business,2,6,2
+S367,24,Male,3.3,1200,3,Arts,1,3,1
+S368,23,Female,3.8,1520,3.7,Computer Science,3,8,3
+S369,21,Male,3.6,1340,3.4,Marketing,2,5,2
+S370,25,Female,3.7,1400,3.5,Engineering,3,7,3
+S371,22,Male,3.4,1260,3.1,Law,1,4,1
+S372,24,Female,3.9,1540,3.9,Business,4,9,4
+S373,23,Male,3.6,1380,3.5,Marketing,3,7,3
+S374,21,Female,3.4,1260,3.1,Psychology,1,4,1
+S375,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S376,22,Female,3.7,1420,3.5,Business,3,7,3
+S377,24,Male,3.5,1300,3.3,Law,2,6,2
+S378,23,Female,3.9,1560,3.9,Computer Science,4,9,5
+S379,21,Male,3.6,1360,3.4,Psychology,2,5,2
+S380,25,Female,3.7,1440,3.6,Marketing,3,7,3
+S381,22,Male,3.4,1240,3,Business,1,4,1
+S382,24,Female,3.8,1500,3.7,Engineering,3,8,3
+S383,23,Male,3.5,1320,3.3,Law,2,5,2
+S384,21,Female,3.7,1460,3.5,Psychology,3,7,3
+S385,25,Male,3.9,1580,3.8,Medicine,4,9,5
+S386,22,Female,3.6,1380,3.4,Business,2,6,2
+S387,24,Male,3.3,1200,3,Arts,1,3,1
+S388,23,Female,3.8,1520,3.7,Computer Science,3,8,3
+S389,21,Male,3.6,1340,3.4,Marketing,2,5,2
+S390,25,Female,3.7,1400,3.5,Engineering,3,7,3
+S391,22,Male,3.4,1260,3.1,Law,1,4,1
+S392,24,Female,3.9,1540,3.9,Business,4,9,4
+S393,23,Male,3.6,1380,3.5,Marketing,3,7,3
+S394,21,Female,3.4,1260,3.1,Psychology,1,4,1
+S395,25,Male,3.8,1480,3.7,Engineering,4,8,4
+S396,22,Female,3.7,1420,3.5,Business,3,7,3
+S397,24,Male,3.5,1300,3.3,Law,2,6,2
+S398,23,Female,3.9,1560,3.9,Computer Science,4,9,5
+S399,21,Male,3.6,1360,3.4,Psychology,2,5,2
+S400,25,Female,3.7,1440,3.6,Marketing,3,7,3
